@@ -311,3 +311,36 @@ venvlauncher.exe - 0.24 MB
 python3.exe - 0.24 MB
 python3 - 0.24 MB
 python.exe - 0.24 MB
+
+==================================================
+SYSTEM HEALTH SNAPSHOT
+Report generated on: 30-12-2026 23:56:02
+
+DISK SPACE INFORMATION
+Total disk space: 475.26 GB
+Used disk space: 151.31 GB
+Free disk space: 323.95 GB
+
+FOLDER SIZE INFORMATION
+C:\Users\vyshn\Desktop\Python_Internship_Week1: 0.01 GB
+
+LARGEST FILES
+cacert.pem - 0.26 MB
+python.exe - 0.24 MB
+python3 - 0.24 MB
+python3.exe - 0.24 MB
+venvlauncher.exe - 0.24 MB
+
+==================================================
+SYSTEM HEALTH SNAPSHOT
+Report generated on: 30-12-2026 23:59:07
+
+DISK SPACE INFORMATION
+Total disk space: 475.26 GB
+Used disk space: 151.33 GB
+Free disk space: 323.92 GB
+
+FOLDER SIZE INFORMATION
+C:\ThisFolderDoesNotExist123: Folder not found
+
+LARGEST FILES
