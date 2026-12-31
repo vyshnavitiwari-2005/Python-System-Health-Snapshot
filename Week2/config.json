@@ -1,0 +1,38 @@
+{
+  "disk_path": ".",
+
+  "folders_to_watch": [
+    "."
+  ],
+
+  "largest_files_count": 5,
+
+  "thresholds": {
+  "min_free_percent": 15,
+"fail_free_percent": 5,
+
+    "max_folder_mb": 2048,
+    "fail_folder_mb": 4096,
+
+    "max_file_mb": 500,
+    "fail_file_mb": 1024
+  },
+
+  "checks": [
+    {
+      "type": "DiskSpaceCheck",
+      "name": "Disk Space",
+      "enabled": true
+    },
+    {
+      "type": "FolderSizeCheck",
+      "name": "Folder Size",
+      "enabled": true
+    },
+    {
+      "type": "LargeFileCheck",
+      "name": "Largest Files",
+      "enabled": true
+    }
+  ]
+}
